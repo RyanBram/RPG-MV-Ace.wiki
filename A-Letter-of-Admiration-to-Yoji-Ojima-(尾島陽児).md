@@ -1,7 +1,3 @@
-## A Letter of Admiration to Yoji Ojima (尾島陽児)
-
----
-
 尾島陽児様
 
 RPG Maker MVの生みの親である貴殿に、深い敬意と感謝の気持ちをお伝えしたく、この手紙を書かせていただきます。
