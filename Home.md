@@ -16,7 +16,7 @@ We believe HTML5 and JavaScript were the right choice in 2015, and they remain t
   RPG Maker MV is more than its name suggests—it's a general-purpose game framework. We explore what it really is under the hood and address common misconceptions.
 
 ### Tribute & History
-- **[[A Letter of Admiration to Yoji Ojima]]** (尾島陽児様への感謝の手紙)  
+- **[[A Letter of Admiration to Yoji Ojima (尾島陽児)]]** 
   A heartfelt tribute to the visionary architect whose brilliant engineering made Project Ace possible. Written in Japanese and English.
 
 ### Technical Documentation
